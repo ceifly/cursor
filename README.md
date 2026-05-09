@@ -18,7 +18,7 @@ tests/
 ## 运行
 
 ```bash
-python -m app.main
+python3 -m app.main
 ```
 
 启动后访问：
@@ -30,6 +30,6 @@ python -m app.main
 ## 测试
 
 ```bash
-python -m unittest
+python3 -m unittest
 ```
 
