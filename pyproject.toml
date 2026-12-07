@@ -1,0 +1,6 @@
+[project]
+name = "simple-python-mvc-demo"
+version = "0.1.0"
+description = "A dependency-free Python MVC routing demo."
+requires-python = ">=3.10"
+
