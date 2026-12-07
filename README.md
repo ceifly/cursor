@@ -2,9 +2,17 @@
 
 打开就能待一会儿的网页。窗外跟着你所在城市此刻的天气和日出日落变化，窗台上可以写下今天，折成纸飞机飞出去，并养一盆记得你浇水的绿萝。
 
-预览：<https://ceifly.github.io/cursor/>
+预览地址：<https://ceifly.github.io/cursor/>
 
-页面放在 `ceifly/cursor` 的 `gh-pages` 分支上。不需要账号。句子、浇水和选择的城市只存在这台浏览器里。
+不需要账号。句子、浇水和选择的城市只存在这台浏览器里。
+
+要让上面的地址打开，需要在仓库里打开一次 GitHub Pages（这次的 GitHub 连接没有 Pages 管理权限，没法代开）：
+
+1. 打开 [Settings → Pages](https://github.com/ceifly/cursor/settings/pages)。
+2. Build and deployment 选 **GitHub Actions**。
+3. 在 [Actions](https://github.com/ceifly/cursor/actions) 里重新运行 **Deploy GitHub Pages**。
+
+也可以改成从分支发布：Source 选 Deploy from a branch，Branch 选 `gh-pages`，文件夹选 `/ (root)`。那个分支上已经是同一份页面。
 
 ## 窗台上有什么
 
