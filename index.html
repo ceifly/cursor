@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>纸浅</title>
+  <meta name="description" content="夜市纸网捞金鱼。纸越湿，水越透，也越容易破。">
+  <meta name="theme-color" content="#120d18">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="pond" aria-hidden="true"></canvas>
+  <p id="file-banner" class="banner" hidden>请用本地服务器打开这个页面。直接双击文件时，浏览器不会加载游戏模块。</p>
+  <button id="sound" class="sound" type="button" aria-pressed="true">声音开</button>
+
+  <div id="hud" class="hud" hidden>
+    <div class="chip">
+      <b id="time">0:50</b>
+      <small>时间</small>
+    </div>
+    <div class="chip">
+      <b id="score">0</b>
+      <small>分</small>
+    </div>
+    <div class="chip">
+      <b id="combo">0</b>
+      <small>连击</small>
+    </div>
+    <div id="sheets" class="sheets" aria-label="剩下的纸"></div>
+    <div id="wet" class="wet">
+      <div id="wet-fill"></div>
+      <span id="wet-label">干</span>
+    </div>
+  </div>
+
+  <p id="bark" class="bark" hidden></p>
+  <p id="hint" class="hint" hidden>按住下网，松开提起</p>
+  <div id="live" class="sr" aria-live="polite"></div>
+
+  <section id="title" class="panel">
+    <div class="card">
+      <div class="seal" aria-hidden="true">浅</div>
+      <h1>纸浅</h1>
+      <p class="sub">夜市纸网捞金鱼</p>
+      <p class="lead">纸越湿，水越透，也越容易破。</p>
+      <ul>
+        <li>按住，网往下沉。</li>
+        <li>松开，提起圈里、网够得到的鱼。</li>
+        <li>越湿越看得见深处。猛地一拖，纸会裂。</li>
+      </ul>
+      <p class="keys">方向键移动，空格下网。一局 50 秒，三张纸。</p>
+      <p id="best-title" class="best">还没有最高分</p>
+      <div class="actions">
+        <button id="start" class="primary" type="button">开始一局</button>
+        <button id="open-album" class="ghost" type="button">鱼鉴</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="result" class="panel" hidden>
+    <div class="card">
+      <h2>收摊</h2>
+      <p id="score-result" class="score-xl">0</p>
+      <p id="best-result" class="best"></p>
+      <p id="combo-result" class="best"></p>
+      <div id="caught" class="row"></div>
+      <p id="line-result" class="line"></p>
+      <div class="actions">
+        <button id="again" class="primary" type="button">再来一局</button>
+        <button id="open-album-result" class="ghost" type="button">鱼鉴</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="album" class="panel" hidden>
+    <div class="card">
+      <h2>鱼鉴</h2>
+      <p class="lead">捞到过的鱼会留在这台浏览器里。</p>
+      <div id="album-list"></div>
+      <div class="actions">
+        <button id="back" class="primary" type="button">返回</button>
+      </div>
+    </div>
+  </section>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
